@@ -1,0 +1,58 @@
+header {
+    background-color :#102A43;
+    color: white;
+    text-align:center;
+    padding: 20px;
+}
+body {
+    margin: 0;
+}
+main {
+    padding: 30px;
+    background-color :aliceBlue
+}
+input {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.nome{
+    grid-column: 1 / -1;
+}
+
+.endereço{
+    grid-column: 1 / -1;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.campos div {
+    display: flex;
+    flex-direction: column;
+}
+
+.campos input {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 100px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: auto;
+}
+form button {
+    display: block;
+    margin: 20px auto;
+}
